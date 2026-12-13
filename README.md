@@ -11,7 +11,7 @@ There are lists with thousands of skills already. This one stays small. To get i
 - do something I can describe in one line
 
 `check.py` tests the first two through the GitHub API and writes the table below, with the licence and last push date.
-It does not test how good a skill is. The `SKILL.md` count is every file in the repo, so it can include copies for other agents and test samples.
+It does not test how good a skill is. The `SKILL.md` count skips files inside `test`, `tests` or `fixtures` folders, but it can still include copies for other agents.
 
 The same check runs every Monday. If a repo disappears, gets archived or drops its skills, the badge above goes red.
 
