@@ -87,6 +87,7 @@ Last checked: 2026-12-13
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Copywriting, SEO, analytics and growth | 53 | MIT | 2026-12-11 |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Technical SEO and schema | 40 | MIT | 2026-12-12 |
 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | Product management, discovery to launch | 72 | MIT | 2026-11-08 |
+| [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) | B2B content planning, market monitoring and lead qualification through the Lead Scorer MCP | 34 | see repo | 2026-12-13 |
 
 ### Make and check skills
 
