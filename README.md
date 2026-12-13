@@ -1,4 +1,4 @@
-# awesome-claude-skills
+# checked-claude-skills
 
 A short list of Claude skills, where every entry is checked by a script instead of just pasted in.
 
