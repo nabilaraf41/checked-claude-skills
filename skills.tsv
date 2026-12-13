@@ -28,6 +28,6 @@ Video and 3D	arjun988/blender-skills	Blender modelling to render
 Marketing and product	coreyhaines31/marketingskills	Copywriting, SEO, analytics and growth
 Marketing and product	AgriciDaniel/claude-seo	Technical SEO and schema
 Marketing and product	phuryn/pm-skills	Product management, discovery to launch
-Make and check skills	NVIDIA/SkillSpector	Scans a skill for malicious patterns before you install it
+Make and check skills	NVIDIA/SkillSpector	Scans a skill for malicious patterns before you install it (its `tests` folder holds unsafe samples on purpose, do not install those)
 Make and check skills	yusufkaraaslan/Skill_Seekers	Builds a skill from a docs site, repo or PDF
 Make and check skills	microsoft/SkillOpt	Improves a skill's text by testing it

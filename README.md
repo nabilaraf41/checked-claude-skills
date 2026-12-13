@@ -92,7 +92,7 @@ Last checked: 2026-12-13
 
 | Repo | What it does | SKILL.md files | Licence | Last push |
 |---|---|---|---|---|
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scans a skill for malicious patterns before you install it | 34 | Apache-2.0 | 2026-12-11 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scans a skill for malicious patterns before you install it (its `tests` folder holds unsafe samples on purpose, do not install those) | 34 | Apache-2.0 | 2026-12-11 |
 | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | Builds a skill from a docs site, repo or PDF | 26 | MIT | 2026-12-07 |
 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | Improves a skill's text by testing it | 5 | MIT | 2026-12-13 |
 
