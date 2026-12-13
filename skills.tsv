@@ -1,0 +1,33 @@
+Start here	anthropics/skills	Anthropic's own skills, good for learning the format
+Start here	addyosmani/agent-skills	General engineering skills: specs, tests, reviews, shipping
+Coding	DietrichGebert/ponytail	Pushes the agent to write less code
+Coding	OthmanAdi/planning-with-files	Keeps the plan in markdown files so work survives a context reset
+Coding	Jeffallan/claude-skills	Full-stack skills split by language and framework
+Coding	wshobson/agents	Big set of plugins, agents and skills, install only what you need
+Coding	google-labs-code/stitch-skills	Skills for the Stitch MCP server
+Coding	erkamyaman/rust-anything	Moves an app to Rust piece by piece, checked against the original
+Design	Leonxlnx/taste-skill	Art direction and a browser check for UI work
+Design	pbakaus/impeccable	Design commands such as polish, critique and audit
+Design	Nutlope/hallmark	Stops the generic AI look in web pages
+Design	emilkowalski/skills	Skills for designers and engineers
+Design	cathrynlavery/diagram-design	Editorial-style diagrams
+Design	kaankiziltug/logo-design-skill	Logo design process and SVG output
+Writing	blader/humanizer	Removes common signs of AI writing
+Writing	ayghri/i-have-adhd	Makes the agent put the answer first
+Writing	sergebulaev/linkedin-skills	LinkedIn posts and comments
+Research and study	mvanhorn/last30days-skill	Researches a topic across Reddit, X, YouTube and more
+Research and study	K-Dense-AI/scientific-agent-skills	Science and data analysis skills
+Research and study	Imbad0202/academic-research-skills	Paper workflow: research, write, review, revise
+Research and study	virgiliojr94/book-to-skill	Turns a book or document into a skill
+Research and study	Orchestra-Research/AI-Research-SKILLs	AI research and ML engineering skills
+Notes and docs	obsidianmd/obsidian-skills	Obsidian's own skills for Markdown, Bases and Canvas
+Notes and docs	AgriciDaniel/claude-obsidian	Files and links your sources in an Obsidian vault
+Video and 3D	heygen-com/hyperframes	Makes and edits video from HTML
+Video and 3D	kajisho5/ffmpeg-skill	Local video editing with FFmpeg
+Video and 3D	arjun988/blender-skills	Blender modelling to render
+Marketing and product	coreyhaines31/marketingskills	Copywriting, SEO, analytics and growth
+Marketing and product	AgriciDaniel/claude-seo	Technical SEO and schema
+Marketing and product	phuryn/pm-skills	Product management, discovery to launch
+Make and check skills	NVIDIA/SkillSpector	Scans a skill for malicious patterns before you install it
+Make and check skills	yusufkaraaslan/Skill_Seekers	Builds a skill from a docs site, repo or PDF
+Make and check skills	microsoft/SkillOpt	Improves a skill's text by testing it
