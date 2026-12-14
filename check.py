@@ -5,6 +5,15 @@ import subprocess
 from pathlib import Path
 
 
+SKIP_DIRS = {"test", "tests", "fixtures"}
+
+
+def is_skill(path):
+    """A SKILL.md that is not a sample kept under a tests or fixtures folder."""
+    *dirs, name = path.split("/")
+    return name == "SKILL.md" and not any(d.lower() in SKIP_DIRS for d in dirs)
+
+
 def gh(path):
     r = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8")
     return json.loads(r.stdout) if r.returncode == 0 else None
@@ -15,7 +24,7 @@ for line in Path("skills.tsv").read_text(encoding="utf-8").splitlines():
     cat, repo, note = line.split("\t")
     info = gh(f"repos/{repo}")
     tree = info and gh(f"repos/{repo}/git/trees/{info['default_branch']}?recursive=1")
-    n = sum(t["path"].split("/")[-1] == "SKILL.md" for t in tree["tree"]) if tree else 0
+    n = sum(is_skill(t["path"]) for t in tree["tree"]) if tree else 0
     if not n or info["archived"]:
         bad += 1
         print(f"FAIL {repo}: {'archived' if info and info['archived'] else 'missing or no SKILL.md'}")
