@@ -9,6 +9,7 @@ There are lists with thousands of skills already. This one stays small. To get i
 - contain at least one real `SKILL.md`
 - not be archived
 - be open source, and work without signing up for the publisher's own service
+- not give medical, legal or money advice (I can't check if that advice is safe)
 - do something I can describe in one line
 
 `check.py` tests the first two (I check the rest by hand) through the GitHub API and writes the table below, with the licence and last push date.
