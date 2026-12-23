@@ -15,6 +15,10 @@ There are lists with thousands of skills already. This one stays small. To get i
 `check.py` tests the first two (I check the rest by hand) through the GitHub API and writes the table below, with the licence and last push date.
 It does not test how good a skill is. The `SKILL.md` count skips files inside `test`, `tests` or `fixtures` folders, but it can still include copies for other agents.
 
+![Four repos pass the check, an archived one and one without a SKILL.md fail](docs/check.png)
+
+*A test run with two bad repos added on purpose. They are not on the list.*
+
 The same check runs every Monday. If a repo disappears, gets archived or drops its skills, the badge above goes red.
 
 **Before you install any skill:** read its `SKILL.md` and scripts. A skill can tell your agent to run commands on your machine.
